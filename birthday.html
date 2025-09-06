@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Vasu</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+    }
+
+    .cake {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cherry {
+      font-size: 2rem;
+      position: absolute;
+      top: -90px; /* moved further UP */
+      left: 50%;
+      transform: translateX(-50%);
+      animation: bounce 1s infinite alternate;
+    }
+
+    .tier {
+      border-radius: 15px;
+      position: relative;
+      margin: 5px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      animation: grow 1s ease forwards;
+      transform: scaleY(0);
+    }
+
+    .tier1 {
+      width: 250px;
+      height: 70px;
+      background: linear-gradient(to bottom, #ff80ab, #ff4081);
+      animation-delay: 0.3s;
+    }
+
+    .tier2 {
+      width: 200px;
+      height: 60px;
+      background: linear-gradient(to bottom, #ff99cc, #ff66b2);
+      animation-delay: 0.6s;
+    }
+
+    .tier3 {
+      width: 150px;
+      height: 50px;
+      background: linear-gradient(to bottom, #ffcce6, #ff80bf);
+      animation-delay: 0.9s;
+    }
+
+    .tier::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 20px;
+      background: white;
+      border-radius: 15px 15px 0 0;
+      box-shadow: inset 0 -5px 0 #fce4ec;
+    }
+
+    .candles {
+      position: absolute;
+      top: -45px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .candle {
+      width: 10px;
+      height: 40px;
+      background: #fff;
+      border-radius: 3px;
+      position: relative;
+    }
+
+    .candle::before {
+      content: "";
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 20px;
+      background: radial-gradient(circle, gold 40%, orange 70%, transparent 80%);
+      border-radius: 50%;
+      animation: flicker 0.25s infinite alternate;
+    }
+
+    @keyframes flicker {
+      from { transform: translateX(-50%) scale(1); opacity: 0.8; }
+      to { transform: translateX(-50%) scale(1.2); opacity: 1; }
+    }
+
+    @keyframes grow {
+      to { transform: scaleY(1); }
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-8px); }
+    }
+
+    .message {
+      margin-top: 30px;
+      font-size: 2rem;
+      color: #ffd700; /* yellow (change to #ffffff for white) */
+      text-shadow: 3px 3px 8px #000;
+      animation: fadeIn 3s ease-in-out;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="cake">
+    <div class="cherry">🍒</div>
+    <div class="tier tier3">
+      <div class="candles">
+        <div class="candle"></div>
+        <div class="candle"></div>
+        <div class="candle"></div>
+      </div>
+    </div>
+    <div class="tier tier2"></div>
+    <div class="tier tier1"></div>
+  </div>
+
+  <div class="message">
+    Happyyyy Birthdayyyy Vasuuuu ❤️ 🎂
+  </div>
+</body>
+</html>
